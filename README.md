@@ -101,7 +101,7 @@ npm run build
 
 The transport check creates a temporary database and its own server on a free loopback port, then shuts it down and removes the temporary data. It does not use your running demo or its records. The ordinary API tests use temporary databases. Importing the backend module also initializes the ignored default demo database; no external data is used.
 
-Local verification on 7 December 2026: **12 backend tests**, **12 SSE-reader tests**, **5 real-HTTP transport checks**, TypeScript checking and the production frontend build passed. Browser verification covered complete and failed streams, Stop and reload of saved partial text. A GitHub Actions workflow is included for Python 3.12 and Node.js 22/24; it has not yet run on a public repository.
+Local verification on 7 December 2026: **12 backend tests**, **12 SSE-reader tests**, **5 real-HTTP transport checks**, TypeScript checking and the production frontend build passed. Browser verification covered complete and failed streams, Stop and reload of saved partial text. GitHub Actions runs these automated checks on Python 3.12 and Node.js 22/24; current results are available in the repository's Actions tab.
 
 ## Scope and limitations
 
